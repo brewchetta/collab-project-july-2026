@@ -12,4 +12,8 @@ You can push a branch up to GitHub and once you have pushed it up you can create
 
 You may also merge branches manually using the terminal however for now it's recommended that you use the Source Control panel in the sidebar.
 
+# Merge Conflicts
+
+A merge conflict can occur when you are merging / finishing a PR. This most often occurs whenever you are working on the same lines of code as another branch which got merged in.
+
 ## Adding Collaborative Partners
