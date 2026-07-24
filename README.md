@@ -10,4 +10,6 @@ Branching is fun, branching is cool!
 
 You can push a branch up to GitHub and once you have pushed it up you can create a pull request (PR) to add it to the main branch...
 
+You may also merge branches manually using the terminal however for now it's recommended that you use the Source Control panel in the sidebar.
+
 ## Adding Collaborative Partners
