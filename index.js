@@ -1,3 +1,16 @@
 console.log("HELLO")
 
 console.log("WORLD")
+
+console.assert("HELLO")
+console.assert("HELLO")
+console.assert("HELLO")
+console.assert("HELLO")
+console.assert("HELLO")
+console.assert("HELLO")
+console.assert("HELLO")
+console.assert("HELLO")
+console.assert("HELLO")
+console.assert("HELLO")
+console.assert("HELLO")
+console.assert("HELLO")
