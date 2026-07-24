@@ -18,4 +18,6 @@ A merge conflict is a conflict which can happen when you merge two branches toge
 
 You will often have to make a choice: you may take one or the other branch and use that branch's code OR you can manually alter the code you see to create a synthesis.
 
+A merge conflict can occur when you are merging / finishing a PR. This most often occurs whenever you are working on the same lines of code as another branch which got merged in.
+
 ## Adding Collaborative Partners
